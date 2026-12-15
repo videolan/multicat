@@ -27,7 +27,7 @@
 
 #if defined(__APPLE__) || defined(__FreeBSD__)
 #define POLLRDHUP 0
-/* uClibc may does not have clock_nanosleep() */
+/* uClibc may not have clock_nanosleep() */
 #elif !defined (__UCLIBC__) || \
        defined (__UCLIBC__) && defined (__UCLIBC_HAS_THREADS_NATIVE__) \
                             && defined (__UCLIBC_HAS_ADVANCED_REALTIME__)
